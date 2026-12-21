@@ -574,7 +574,7 @@ a {
 }
 
 .fv .fv__title {
-  font-size: 24px;
+  font-size: min(24px, 6.25vw);
   font-weight: 700;
   letter-spacing: 0.48px;
   margin-top: 47px;
@@ -1893,7 +1893,7 @@ a {
   }
 
   .fv .fv__title {
-    font-size: 40px;
+    font-size: min(40px, 3.25vw);
     letter-spacing: 0.96px;
     margin-top: 225px;
     text-align: left;
