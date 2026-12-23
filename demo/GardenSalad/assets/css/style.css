@@ -416,11 +416,11 @@ a {
 }	
 
 .parallax-bg-1 {
-  background-image: url("../img/palalax-1.png");
+  background-image: url("../img/palalax-1.webp");
 }
 
 .parallax-bg-2 {
-  background-image: url("../img/palalax-2.png");
+  background-image: url("../img/palalax-2.webp");
 }
 
 .menu {
@@ -1006,7 +1006,7 @@ a {
 }
 
 .contact {
-  background: url("../img/contact-bg-pc.png") no-repeat center/cover;
+  background: url("../img/contact-bg-pc.webp") no-repeat center/cover;
   padding: 64px 16px;
 }
 

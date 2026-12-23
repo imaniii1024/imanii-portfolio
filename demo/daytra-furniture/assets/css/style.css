@@ -254,7 +254,7 @@ a {
 }
 
 .p-hero {
-	background: linear-gradient(rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.12)), url("../img/fv.png") center top/cover no-repeat;
+	background: linear-gradient(rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.12)), url("../img/fv.webp") center top/cover no-repeat;
 	min-height: 742px;
 }
 
@@ -612,7 +612,7 @@ a {
 }
 
 .p-solution {
-	background: url("../img/solution-bg.png") center/cover no-repeat;
+	background: url("../img/solution-bg.webp") center/cover no-repeat;
 	min-height: 760px;
 	overflow: visible;
 	padding: 88px 0 96px;
@@ -772,7 +772,7 @@ a {
 }
 
 .p-feature {
-	background: url("../img/feature-bg.png") center top/cover no-repeat;
+	background: url("../img/feature-bg.webp") center top/cover no-repeat;
 	padding: 80px 0;
 }
 

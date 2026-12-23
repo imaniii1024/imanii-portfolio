@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,9 +15,9 @@
       <div class="header__inner">
         <nav class="header__nav header__nav--left only-pc">
           <ul>
-            <li><a href="#">OWNER’S PROFILE</a></li>
-            <li><a href="#">FEATURE</a></li>
-            <li><a href="#">MEMBER’S VOICE</a></li>
+            <li><a href="#profile">OWNER’S PROFILE</a></li>
+            <li><a href="#feature">FEATURE</a></li>
+            <li><a href="#members-voice">MEMBER’S VOICE</a></li>
           </ul>
         </nav>
         <h1 class="header__logo">
@@ -27,9 +27,9 @@
         </h1>
         <nav class="header__nav header__nav--right only-pc">
           <ul>
-            <li><a href="#">PRICE</a></li>
-            <li><a href="#">Q&A</a></li>
-            <li><a href="#">ACCESS</a></li>
+            <li><a href="#price">PRICE</a></li>
+            <li><a href="#qa">Q&A</a></li>
+            <li><a href="#access">ACCESS</a></li>
           </ul>
         </nav>
 
@@ -38,12 +38,20 @@
             >LINE予約</a
           >
         </div>
-        <button class="hamburger only-sp" aria-label="Menu">
+        <button class="hamburger only-sp" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="mobile-nav">
           <span class="line line1"></span>
           <span class="line line2"></span>
           <span class="line line3"></span>
         </button>
       </div>
+      <nav id="mobile-nav" class="mobile-nav" aria-label="モバイルメニュー" hidden>
+        <a href="#profile">OWNER’S PROFILE</a>
+        <a href="#feature">FEATURE</a>
+        <a href="#members-voice">MEMBER’S VOICE</a>
+        <a href="#price">PRICE</a>
+        <a href="#qa">Q&amp;A</a>
+        <a href="#access">ACCESS</a>
+      </nav>
     </header>
 
     <div class="section fv">
@@ -122,7 +130,7 @@
       </div>
     </section>
 
-    <section class="profile">
+    <section class="profile" id="profile">
       <div class="profile__inner">
         <div class="section-title section-title-profile">
           <h2 class="section-title__en">OWNER’S PROFILE</h2>
@@ -206,7 +214,7 @@
       </div>
     </section>
 
-    <section class="feature">
+    <section class="feature" id="feature">
       <p class="feature__text">
         MELIA FITNESSは<br class="only-sp" />そんな悩みをお持ちの方にこそ<br />
         ご利用していただきたい理由があります。
@@ -315,7 +323,7 @@
       </picture>
     </div>
 
-    <section class="members-voice">
+    <section class="members-voice" id="members-voice">
       <div class="members-voice__inner">
         <div class="section-title section-title-members-voice">
           <h2 class="section-title__en">MEMBER’S VOICE</h2>
@@ -381,7 +389,7 @@
       </div>
     </section>
 
-    <section class="price">
+    <section class="price" id="price">
       <div class="price__inner">
         <!-- セクションタイトル -->
         <div class="section-title section-title-price">
@@ -495,7 +503,7 @@
       </div>
     </section>
 
-    <section class="QandA">
+    <section class="QandA" id="qa">
       <div class="QandA__inner">
         <div class="section-title section-title-QandA">
           <h2 class="section-title__en">Q&A</h2>
@@ -564,7 +572,7 @@
       <img src="assets/img/gym-sp.png" alt="ジム" />
     </picture>
 
-    <section class="access">
+    <section class="access" id="access">
       <div class="access__inner">
         <div class="section-title section-title-access">
           <h2 class="section-title__en">ACCESS</h2>
@@ -642,17 +650,17 @@
       <div class="footer__inner">
         <div class="footer__first">
           <div class="footer__logo">
-            <a href="#"><img src="assets/img/header-logo.png" alt="ロゴ" /></a>
+            <a href="#" data-demo-home="true"><img src="assets/img/header-logo.png" alt="ロゴ" /></a>
           </div>
           <nav class="footer__nav">
             <ul class="footer__links">
-              <li class="footer__link only-sp"><a href="#">TOP</a></li>
-              <li class="footer__link"><a href="#">OWNER’S PROFILE</a></li>
-              <li class="footer__link"><a href="#">FEATURE</a></li>
-              <li class="footer__link"><a href="#">MEMBER’S VOICE</a></li>
-              <li class="footer__link"><a href="#">PRICE</a></li>
-              <li class="footer__link"><a href="#">Q&A</a></li>
-              <li class="footer__link"><a href="#">ACCESS</a></li>
+              <li class="footer__link only-sp"><a href="#" data-demo-home="true">TOP</a></li>
+              <li class="footer__link"><a href="#profile">OWNER’S PROFILE</a></li>
+              <li class="footer__link"><a href="#feature">FEATURE</a></li>
+              <li class="footer__link"><a href="#members-voice">MEMBER’S VOICE</a></li>
+              <li class="footer__link"><a href="#price">PRICE</a></li>
+              <li class="footer__link"><a href="#qa">Q&A</a></li>
+              <li class="footer__link"><a href="#access">ACCESS</a></li>
             </ul>
             <ul class="footer__sns">
               <li class="footer__snsLink">
@@ -684,5 +692,6 @@
 
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="./assets/js/main.js"></script>
+    <script src="../demo-notice.js"></script>
   </body>
 </html>

@@ -204,6 +204,16 @@ a {
   padding: 0;
 }
 
+.mobile-nav[hidden] { display: none; }
+.mobile-nav:not([hidden]) {
+  display: grid;
+  gap: 0;
+  padding: 10px 24px 20px;
+  background: #fff;
+}
+.mobile-nav a { padding: 12px 0; border-bottom: 1px solid #ddd; }
+@media (min-width: 1024px) { .mobile-nav:not([hidden]) { display: none; } }
+
 .header .hamburger .line {
   background-color: #393327;
   display: block;
@@ -1389,6 +1399,10 @@ a {
     display: none;
   }
 
+  .header .hamburger.only-sp {
+    display: inline-flex;
+  }
+
   .header .header__inner {
     margin-left: 50px;
     margin-right: 50px;
@@ -1988,7 +2002,7 @@ a {
   }
 
   .campaign {
-    background: url(../img/campaign-pc.png) no-repeat center center/cover;
+    background: url(../img/campaign-pc.webp) no-repeat center center/cover;
   }
 
   .campaign .campaign__title {
